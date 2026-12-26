@@ -28,5 +28,5 @@ Estou aprendendo desenvolvimento web e inteligência artificial, um passo de cad
 
 ## Para onde estou indo
 
-Construir sistemas que resolvem problemas reais de pequenos negócios, com IA dentro.
+Atuar como desenvolvedor full stack, criando aplicações web completas e usando IA no desenvolvimento.
 
