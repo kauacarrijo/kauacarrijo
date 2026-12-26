@@ -6,7 +6,6 @@ Estou aprendendo desenvolvimento web e inteligência artificial, um passo de cad
 
 - Formação Full Stack no [DevClub](https://devclub.com.br)
 - Concluído: fundamentos, HTML, CSS, Git, GitHub e JavaScript
-- Agora: começando React
 
 ## Tecnologias
 
